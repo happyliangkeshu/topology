@@ -137,8 +137,13 @@ class HandleTopology:
 
             OneModuledfList = split_dataframe_by_empty_cols(OneSheetDf)
 
+            a = 1
+            b = 2
 
-            
+
+
+
+
 
             ### 遍历第i个dataframe 因空格分解后的dataframe列表
             for j in range(0, len(OneModuledfList)):
